@@ -1,0 +1,43 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../f8_shop"
+		},
+		{
+			"path": "../../WED201c_PE_2_FA25_715438"
+		},
+		{
+			"path": "../../WED201c_PE_2_FA25_715438 (1)"
+		},
+		{
+			"path": "../../WED201c_PE_1_FA25_214569 (1)"
+		},
+		{
+			"path": "../../WED201c_PE_SU25_612978 (1)"
+		},
+		{
+			"path": "../../WED201c_PE_1_SU25_512974"
+		},
+		{
+			"path": "../../WED201c_PE_SP25_121314"
+		},
+		{
+			"path": "../../WED201c_RE_SP25_676869"
+		},
+		{
+			"path": "../../../Documents/WED201c_PE_1_SP26_329176"
+		},
+		{
+			"path": "../../recipe-page-main"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Downloads"
+	}
+}
